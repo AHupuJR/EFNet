@@ -100,7 +100,12 @@ Use GoPro events to train the model. If you want to use your own event represent
 
 GoPro with SCER: [[ETH_share_link](https://data.vision.ee.ethz.ch/csakarid/shared/EFNet/GOPRO.zip)]  [[BaiduYunPan](https://pan.baidu.com/s/1TxWdMB2LjdlgIvuc6QN-Bg)/code: 3wm8]
 
-REBlur with SCER: [[ETH_share_link](https://data.vision.ee.ethz.ch/csakarid/shared/EFNet/REBlur.zip)]  [[BaiduYunPan](https://pan.baidu.com/s/13v0CjlFUXt9TxXI0Co9tQQ?pwd=f6ha#list/path=%2F)/code:f6ha]
+REBlur with SCER: [[Hugging Face](https://huggingface.co/datasets/Lei0331/REBlur)]
+
+```bash
+pip install -U huggingface_hub
+hf download Lei0331/REBlur --repo-type dataset --local-dir ./datasets/REBlur
+```
 
 We also provide scripts to convert raw event files to SCER using scripts in [./scripts/data_preparation/](./scripts/data_preparation/). You can also design your own event representation by modify the script. Raw event files download:
 
@@ -142,9 +147,9 @@ REBlur with raw events: [[ETH_share_link](https://data.vision.ee.ethz.ch/csakari
 
 * prepare data
   
-  * download the REBlur dataset (see [Dataset](dataset_section)) to 
+  * download the REBlur dataset from [Hugging Face](https://huggingface.co/datasets/Lei0331/REBlur) (see [Dataset](#dataset_section)) to `./datasets`:
     ```bash
-    ./datasets
+    hf download Lei0331/REBlur --repo-type dataset --local-dir ./datasets/REBlur
     ```
 
   * it should be like:
